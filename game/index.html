@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thornwild Hollow — a tiny survival game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <h1>Thornwild Hollow</h1>
+  <p class="tagline">Gather by day. Build a fire. Hold the light against the thornwolves by night.</p>
+  <canvas id="game" width="960" height="600"></canvas>
+  <p class="help">Survive as many days as you can: chop pines, chip boulders, pick berries,
+  craft a stone axe, a campfire and walls (keys 1–5), eat raw berries with Q or cooked food with F,
+  and never stand in the dark away from firelight when the wolves come.</p>
+</main>
+<script src="world-generation.js"></script>
+<script src="day-night-cycle.js"></script>
+<script src="crafting-recipes.js"></script>
+<script src="player-controller.js"></script>
+<script src="creature-ai.js"></script>
+<script src="rendering.js"></script>
+<script src="hud-rendering.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+/* Thornwild Hollow — page styling around the canvas. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 24px 12px 40px;
+  background: #22331d radial-gradient(circle at 50% 0%, #31491f 0, #22331d 55%);
+  color: #f2ecd8; font-family: system-ui, sans-serif; text-align: center;
+}
+.wrap { max-width: 992px; margin: 0 auto; }
+h1 { margin: 0 0 4px; font-size: 30px; letter-spacing: 1px; color: #ffe9a8; }
+.tagline { margin: 0 0 14px; color: #cfd8bd; }
+canvas {
+  width: 960px; max-width: 100%; height: auto;
+  border: 3px solid #c9b98a; border-radius: 6px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); background: #5d8a48;
+}
+.help { max-width: 900px; margin: 12px auto 0; font-size: 14px; line-height: 1.5; color: #d8dfc8; }
